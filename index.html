@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clicky Clacky Studios — Neon Void: Pure Fill</title>
+  <meta name="description" content="Official developer page of Clicky Clacky Studios, creator of Neon Void: Pure Fill." />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050712;
+      --card: #0e1427;
+      --border: #1e2a4a;
+      --cyan: #00e5ff;
+      --magenta: #ff2e97;
+      --text: #eef3ff;
+      --muted: #98a6c9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 20% 10%, rgba(0, 229, 255, 0.16), transparent 40%),
+        radial-gradient(circle at 80% 0%, rgba(255, 46, 151, 0.14), transparent 36%),
+        var(--bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 18px;
+    }
+    main {
+      width: 100%;
+      max-width: 720px;
+      background: rgba(14, 20, 39, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+      text-align: center;
+    }
+    .studio {
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.9rem, 4.5vw, 2.6rem);
+      line-height: 1.15;
+      color: #fff;
+    }
+    p {
+      margin: 0 auto 24px;
+      max-width: 540px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+    .cta {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--cyan), #38bdf8);
+      color: #03101d;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 13px 26px;
+      border-radius: 999px;
+      margin-bottom: 28px;
+      box-shadow: 0 0 24px rgba(0, 229, 255, 0.35);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 0 32px rgba(0, 229, 255, 0.55);
+    }
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .links a {
+      display: block;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.94rem;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+    .links a:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 0.84rem;
+      color: #6e7da4;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="studio">Clicky Clacky Studios</div>
+    <h1>Neon Void: Pure Fill</h1>
+    <p>
+      Satisfying one-tap neon arcade puzzle game. Fill the void without hitting the orbs, unlock neon themes, and climb the leaderboards.
+    </p>
+
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.clickyclackystudios.neonvoid" target="_blank" rel="noopener noreferrer">
+      Get it on Google Play
+    </a>
+
+    <div class="links">
+      <a href="./privacy-policy.html">Privacy Policy</a>
+      <a href="./delete-data.html">Data Deletion</a>
+      <a href="./app-ads.txt">app-ads.txt</a>
+      <a href="mailto:clickyclackystudios@gmail.com">Support Email</a>
+    </div>
+
+    <footer>
+      &copy; 2026 Clicky Clacky Studios &middot; Fırat Soykan &middot; clickyclackystudios@gmail.com
+    </footer>
+  </main>
+</body>
+</html>

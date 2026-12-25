@@ -1,1 +1,15 @@
+#Updated 25.12.2026
+#Appodeal
+appodeal.com, 263757, DIRECT
+
+#BidMachine
+bidmachine.io, 1, DIRECT
+bidmachine.io, 466, DIRECT
+
+#AdMob
 google.com, pub-3951743357733758, DIRECT, f08c47fec0942fa0
+
+#Resellers
+152media.info, 152M312, RESELLER
+152media.info, 152M499, RESELLER
+152media.info, 152M1093, RESELLER
